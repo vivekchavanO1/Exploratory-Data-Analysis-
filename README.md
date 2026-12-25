@@ -1,6 +1,7 @@
 # 🔍 Exploratory Data Analysis w/ SQL: Job Market Analytics
 
-![EDA Project Overview](../../Resources/images/1_1_Project1_EDA.png)
+<img width="1428" height="1032" alt="1_1_Project1_EDA" src="https://github.com/user-attachments/assets/4130cfe5-fb74-47cb-9833-0738a22a8d67" />
+
 
 A SQL project analyzing the data engineer job market using real world job posting data. It demonstrates my ability to **write production-quality analytical SQL, design efficient queries, and turn business questions into data-driven insights**.
 
